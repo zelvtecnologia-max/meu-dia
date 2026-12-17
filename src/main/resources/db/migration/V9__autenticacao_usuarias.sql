@@ -1,0 +1,5 @@
+ALTER TABLE usuarias
+    ADD COLUMN email VARCHAR(190) NOT NULL,
+    ADD COLUMN senha_hash VARCHAR(100) NOT NULL,
+    ADD COLUMN ativo BOOLEAN NOT NULL DEFAULT TRUE,
+    ADD CONSTRAINT uk_usuaria_email UNIQUE (email);

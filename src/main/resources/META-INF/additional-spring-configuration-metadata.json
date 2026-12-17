@@ -1,0 +1,9 @@
+{"properties": [
+  {"name": "app.cors.allowed-origins", "type": "java.lang.String", "description": "Origens de frontend autorizadas para chamadas CORS, separadas por vírgula."},
+  {"name": "app.bootstrap-admin.email", "type": "java.lang.String", "description": "E-mail da conta administrativa criada na inicialização."},
+  {"name": "app.bootstrap-admin.password", "type": "java.lang.String", "description": "Senha (mínimo de 12 caracteres) da conta administrativa inicial."},
+  {"name": "app.bootstrap-admin.nome", "type": "java.lang.String", "description": "Nome da conta administrativa inicial."},
+  {"name": "security.encryption-key", "type": "java.lang.String", "description": "Chave AES de 32 bytes em Base64 usada para criptografar campos sensíveis."},
+  {"name": "app.login.max-tentativas", "type": "java.lang.Integer", "description": "Tentativas de login malsucedidas antes do bloqueio temporário."},
+  {"name": "app.login.bloqueio-minutos", "type": "java.lang.Integer", "description": "Duração, em minutos, do bloqueio temporário de login."}
+]}
